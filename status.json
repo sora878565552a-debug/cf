@@ -1,39 +1,39 @@
 {
-  "at": "2026-11-30T03:44:48.130Z",
-  "candidates": 202,
-  "alive": 101,
+  "at": "2026-11-30T23:06:11.956Z",
+  "candidates": 204,
+  "alive": 95,
   "picks": [
+    {
+      "ip": "172.64.152.8",
+      "colo": "SIN",
+      "tcpMs": 84,
+      "raw": 0.998,
+      "score": 1.038,
+      "samples": 2
+    },
     {
       "ip": "104.18.41.242",
       "colo": "SIN",
-      "tcpMs": 80,
-      "raw": 0.934,
-      "score": 0.994,
-      "samples": 3
-    },
-    {
-      "ip": "104.18.36.79",
-      "colo": "SIN",
-      "tcpMs": 83,
-      "raw": 0.735,
-      "score": 0.7949999999999999,
-      "samples": 3
+      "tcpMs": 87,
+      "raw": 0.975,
+      "score": 1.035,
+      "samples": 4
     },
     {
       "ip": "172.64.155.28",
       "colo": "SIN",
-      "tcpMs": 76,
-      "raw": 0.907,
-      "score": 0.927,
-      "samples": 1
+      "tcpMs": 88,
+      "raw": 0.975,
+      "score": 1.015,
+      "samples": 2
     },
     {
-      "ip": "172.64.152.8",
+      "ip": "104.18.36.79",
       "colo": "SIN",
-      "tcpMs": 78,
-      "raw": 0.842,
-      "score": 0.862,
-      "samples": 1
+      "tcpMs": 79,
+      "raw": 0.928,
+      "score": 0.988,
+      "samples": 4
     }
   ]
 }
