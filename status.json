@@ -1,77 +1,39 @@
 {
-  "at": "2026-12-07T01:49:05.071Z",
-  "candidates": 204,
-  "alive": 90,
+  "at": "2026-12-08T02:25:45.401Z",
+  "candidates": 208,
+  "alive": 98,
   "picks": [
-    {
-      "ip": "104.18.47.163",
-      "colo": "SIN",
-      "tcpMs": 85,
-      "raw": 0.97,
-      "score": 1.01,
-      "samples": 2,
-      "dataMs": 800
-    },
-    {
-      "ip": "172.64.152.45",
-      "colo": "SIN",
-      "tcpMs": 82,
-      "raw": 0.64,
-      "score": 0.68,
-      "samples": 2,
-      "dataMs": 2010
-    },
     {
       "ip": "104.18.35.242",
       "colo": "SIN",
-      "tcpMs": 94,
+      "tcpMs": 108,
       "raw": 0.584,
       "score": 0.6439999999999999,
-      "samples": 3,
-      "dataMs": 2181
+      "samples": 4
     },
     {
       "ip": "172.64.156.136",
       "colo": "SIN",
-      "tcpMs": 87,
+      "tcpMs": 88,
       "raw": 0.54,
-      "score": 0.56,
-      "samples": 1,
-      "dataMs": 2222
+      "score": 0.5800000000000001,
+      "samples": 2
     },
     {
       "ip": "172.64.155.195",
       "colo": "SIN",
-      "tcpMs": 82,
+      "tcpMs": 78,
       "raw": 0.517,
-      "score": 0.537,
-      "samples": 1,
-      "dataMs": 1100
+      "score": 0.557,
+      "samples": 2
     },
     {
       "ip": "104.18.35.121",
       "colo": "SIN",
-      "tcpMs": 76,
+      "tcpMs": 82,
       "raw": 0.51,
-      "score": 0.53,
-      "samples": 1,
-      "dataMs": 1327
-    },
-    {
-      "ip": "172.64.155.109",
-      "colo": "SIN",
-      "tcpMs": 92,
-      "raw": 0.45,
-      "score": 0.49,
+      "score": 0.55,
       "samples": 2
-    },
-    {
-      "ip": "104.18.36.79",
-      "colo": "SIN",
-      "tcpMs": 79,
-      "raw": 0.404,
-      "score": 0.464,
-      "samples": 10
     }
   ]
 }
