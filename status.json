@@ -1,31 +1,40 @@
 {
-  "at": "2026-12-09T04:03:15.406Z",
-  "candidates": 204,
+  "at": "2026-12-10T04:57:37.102Z",
+  "candidates": 203,
   "alive": 90,
   "picks": [
     {
+      "ip": "172.64.155.73",
+      "colo": "SIN",
+      "tcpMs": 83,
+      "raw": 0.91,
+      "score": 0.9500000000000001,
+      "samples": 2,
+      "dataMs": 1464
+    },
+    {
       "ip": "104.18.35.242",
       "colo": "SIN",
-      "tcpMs": 82,
+      "tcpMs": 74,
       "raw": 0.584,
       "score": 0.6439999999999999,
-      "samples": 5
+      "samples": 6
     },
     {
       "ip": "172.64.155.195",
       "colo": "SIN",
-      "tcpMs": 82,
+      "tcpMs": 80,
       "raw": 0.517,
       "score": 0.577,
-      "samples": 3
+      "samples": 4
     },
     {
       "ip": "172.64.156.136",
       "colo": "SIN",
-      "tcpMs": 82,
+      "tcpMs": 75,
       "raw": 0.504,
       "score": 0.5640000000000001,
-      "samples": 3
+      "samples": 4
     }
   ]
 }
